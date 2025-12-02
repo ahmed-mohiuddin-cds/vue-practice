@@ -1,0 +1,22 @@
+{
+  "name": "to-do-server",
+  "version": "1.0.0",
+  "description": "A server for the vue todo app",
+  "license": "ISC",
+  "author": "Ahmed Mohiuddin Shah",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.13.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.13.0"
+  }
+}
